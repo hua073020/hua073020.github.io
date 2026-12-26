@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weihua Wang | Academic profile</title>
+  <style>
+    :root { --ink:#192b2b; --muted:#60706b; --paper:#f6f5ee; --line:#d7ddd4; --accent:#a45b42; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,-apple-system,sans-serif; }
+    a { color:inherit; text-decoration:none; }
+    .wrap { width:min(1100px,calc(100% - 48px)); margin:auto; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:28px 0; border-bottom:1px solid var(--line); }
+    .brand { font:italic 30px Georgia,serif; color:var(--accent); }
+    nav { display:flex; gap:30px; font-size:13px; letter-spacing:.04em; }
+    nav a:hover,.link:hover { color:var(--accent); }
+    .hero { min-height:520px; display:grid; grid-template-columns:1.3fr .7fr; align-items:center; gap:50px; padding:70px 0; border-bottom:1px solid var(--line); }
+    .eyebrow,.number { font-size:11px; text-transform:uppercase; letter-spacing:.2em; color:var(--muted); }
+    h1 { font:normal clamp(56px,7vw,96px)/.97 Georgia,serif; letter-spacing:-.05em; margin:24px 0; }
+    h1 em { color:var(--accent); font-weight:normal; }
+    .intro { font:24px/1.5 Georgia,serif; max-width:590px; color:#40534d; }
+    .links { display:flex; flex-wrap:wrap; gap:22px; margin-top:32px; font-size:13px; }
+    .link { border-bottom:1px solid var(--accent); padding-bottom:4px; }
+    .portrait { aspect-ratio:1; border-radius:50%; background:#e4eae0; display:grid; place-items:center; position:relative; overflow:hidden; }
+    .portrait:before,.portrait:after { content:""; position:absolute; border:1px solid #b8c9bc; border-radius:50%; inset:10%; }
+    .portrait:after { inset:20%; border-color:#c4937d; }
+    .portrait span { font:italic clamp(64px,9vw,120px) Georgia,serif; color:#7e9a8a; z-index:1; }
+    section { padding:70px 0; border-bottom:1px solid var(--line); }
+    .section-head { display:flex; align-items:baseline; gap:24px; margin-bottom:32px; }
+    h2 { font:normal 42px Georgia,serif; letter-spacing:-.03em; margin:0; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .card { border-top:1px solid #81958a; padding:22px 0; }
+    h3 { font:normal 24px Georgia,serif; margin:0 0 14px; }
+    p { line-height:1.7; color:var(--muted); }
+    footer { display:flex; justify-content:space-between; gap:20px; padding:28px 0 50px; color:var(--muted); font-size:12px; }
+    @media (max-width:720px) { nav { gap:14px; } .hero { grid-template-columns:1fr; padding:55px 0; } .portrait { max-width:280px; } .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="brand" href="#top">WW.</a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#work">Work</a></nav></header>
+    <main id="top">
+      <div class="hero">
+        <div><div class="eyebrow">Academic profile · Sichuan Normal University</div><h1>Weihua <em>Wang</em></h1><p class="intro">Research, ideas, and work in progress.</p><div class="links"><a class="link" href="https://orcid.org/0009-0006-9940-1921">ORCID ↗</a><a class="link" href="https://github.com/hua073020">GitHub ↗</a></div></div>
+        <div class="portrait" aria-label="Decorative initials"><span>WW</span></div>
+      </div>
+      <section id="about"><div class="section-head"><span class="number">01 /</span><h2>About</h2></div><p>Weihua Wang is affiliated with Sichuan Normal University. A short biography can be added here.</p></section>
+      <section id="research"><div class="section-head"><span class="number">02 /</span><h2>Research</h2></div><div class="grid"><div class="card"><h3>Research interests</h3><p>Add a short description of your research interests.</p></div><div class="card"><h3>Current projects</h3><p>Add projects you would like to share publicly.</p></div><div class="card"><h3>Connections</h3><p>Find my scholarly record on <a class="link" href="https://orcid.org/0009-0006-9940-1921">ORCID</a>.</p></div></div></section>
+      <section id="work"><div class="section-head"><span class="number">03 /</span><h2>Selected work</h2></div><p>Publications and selected projects can be added here.</p></section>
+    </main>
+    <footer><span>© Weihua Wang</span><span>Sichuan Normal University</span></footer>
+  </div>
+</body>
+</html>
